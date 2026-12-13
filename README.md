@@ -1,10 +1,11 @@
 # Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using LLM
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IzharFahriansyah/Automated-Pipeline-for-Player-Persona-Generation-from-Behavioral-Telemetry-Using-LLM/blob/main/Project_Zomboid_Preprocess_and_Player_Clustering_FIX.ipynb)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FICoSEIT71717.2026.11789982-blue)](https://doi.org/10.1109/ICoSEIT71717.2026.11789982)
 
 An automated pipeline that turns raw player behavioral telemetry into structured, human-readable **player personas**. It combines unsupervised clustering with a prompt-engineered Large Language Model. *Project Zomboid* serves as the experimental case study.
 
-This repository accompanies the paper **"Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using Large Language Models"**, accepted at **ICoSEIT 2026**, and the undergraduate thesis (Tugas Akhir) in Software Engineering at Telkom University.
+This repository accompanies the paper **"Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using Large Language Models"**, published in the proceedings of **ICoSEIT 2026** (IEEE), and the undergraduate thesis (Tugas Akhir) in Software Engineering at Telkom University.
 
 ---
 
@@ -85,13 +86,16 @@ This work builds on the baseline of Rahardian et al. (2024).
 
 If you use this work, please cite:
 
+> M. I. Fahriansyah, J. H. Husen, A. H. Prayogo and A. R. Faqih, "Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using Large Language Models," *2026 4th International Conference on Software Engineering and Information Technology (ICoSEIT)*, Bandung, Indonesia, 2026, pp. 364–369, doi: [10.1109/ICoSEIT71717.2026.11789982](https://doi.org/10.1109/ICoSEIT71717.2026.11789982).
+
 ```bibtex
-@inproceedings{fahriansyah2026apg,
-  title     = {Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using Large Language Models},
-  author    = {Fahriansyah, Muhammad Izhar},
-  booktitle = {International Conference on Software Engineering and Information Technology (ICoSEIT)},
-  year      = {2026}
-}
+@INPROCEEDINGS{11789982,
+  author={Fahriansyah, Muhammad Izhar and Husen, Jati H. and Prayogo, Ario H. and Faqih, Adam R.},
+  booktitle={2026 4th International Conference on Software Engineering and Information Technology (ICoSEIT)},
+  title={Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using Large Language Models},
+  year={2026},
+  pages={364-369},
+  doi={10.1109/ICoSEIT71717.2026.11789982}}
 ```
 
 ---
