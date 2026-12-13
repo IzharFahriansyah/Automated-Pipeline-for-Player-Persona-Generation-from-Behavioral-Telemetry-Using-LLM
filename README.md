@@ -1,6 +1,5 @@
 # Automated Pipeline for Player Persona Generation from Behavioral Telemetry Using LLM
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IzharFahriansyah/Automated-Pipeline-for-Player-Persona-Generation-from-Behavioral-Telemetry-Using-LLM/blob/main/Project_Zomboid_Preprocess_and_Player_Clustering_FIX.ipynb)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICoSEIT71717.2026.11789982-blue)](https://doi.org/10.1109/ICoSEIT71717.2026.11789982)
 
 An automated pipeline that turns raw player behavioral telemetry into structured, human-readable **player personas**. It combines unsupervised clustering with a prompt-engineered Large Language Model. *Project Zomboid* serves as the experimental case study.
